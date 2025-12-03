@@ -140,7 +140,7 @@ end tell
    - This allows you to restore rules if they're accidentally deleted
 
 4. **Case number variations:**
-   - If Ex Libris uses different formats (e.g., "Case: 12345", "CASE 12345", "Ticket #12345"), you may need to:
+   - If Ex Libris uses different formats (e.g., "Case: 12345", "CASE 12345", "Case #12345"), you may need to:
      - Add multiple conditions to a single rule (using OR logic)
      - Create separate rules for each variation
 

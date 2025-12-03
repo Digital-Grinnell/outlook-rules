@@ -15,7 +15,7 @@ Automatically organize emails from "Ex Libris Support" that contain case number 
 
 ## Recommended Workflow
 
-Due to Outlook for Mac's limitations, you have two options:
+Due to Outlook for Mac's limitations, you have three options:
 
 ### Option 1: Manual Subfolder Pre-creation (Recommended)
 
@@ -91,6 +91,8 @@ If creating multiple rules is too cumbersome, use a simpler approach:
 
 ## Alternative: Using AppleScript (Advanced)
 
+### Option 3: AppleScript Automation
+
 For users comfortable with scripting, you can use AppleScript to achieve more dynamic folder organization:
 
 1. **Create a base rule** to move Ex Libris emails to the `Ex-Libris-Support` folder
@@ -156,7 +158,9 @@ end tell
 - Check rule is enabled and conditions are correct
 
 ### Multiple matches:
-- If an email matches multiple rules, only the first matching rule will execute unless you uncheck "Stop processing more rules" (not recommended for this use case)
+- If an email matches multiple rules, only the first matching rule will execute by default
+- Each rule has a "Stop processing more rules" checkbox (enabled by default) that prevents subsequent rules from running
+- For this use case, keep this option enabled to ensure each email is moved only once
 
 ### Missing emails:
 - Check your **Junk Email** folder
